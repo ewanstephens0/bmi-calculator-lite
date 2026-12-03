@@ -10,3 +10,5 @@ A simple tool for calculating Body Mass Index.
 
 ## Purpose
 To provide a simple BMI calculation.
+## Usage
+Enter your height and weight to calculate your Body Mass Index.
