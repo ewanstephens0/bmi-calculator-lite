@@ -14,3 +14,5 @@ To provide a simple BMI calculation.
 Enter your height and weight to calculate your Body Mass Index.
 ## Example
 Calculate BMI using a height of 170 cm and a weight of 65 kg.
+## Project Goals
+Provide a simple and accessible BMI calculation tool.
