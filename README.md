@@ -19,3 +19,5 @@ Provide a simple and accessible BMI calculation tool.
 ## Key Benefits
 - Quick BMI calculations
 - Simple result presentation
+## Future Improvements
+- Add metric and imperial unit options.
