@@ -23,3 +23,5 @@ Provide a simple and accessible BMI calculation tool.
 - Add metric and imperial unit options.
 ## Usage Tips
 Use accurate measurements and treat BMI as a screening indicator only.
+## Testing Checklist
+- [ ] Compare BMI results with manual calculations.
